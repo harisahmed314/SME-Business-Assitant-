@@ -1,0 +1,415 @@
+{
+  "thread_20260202_034226": {
+    "id": "thread_20260202_034226",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T03:42:26.323602",
+    "updated_at": "2026-02-02T03:42:26.323602",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_034623": {
+    "id": "thread_20260202_034623",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T03:46:23.853455",
+    "updated_at": "2026-02-02T03:46:23.853455",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_034624": {
+    "id": "thread_20260202_034624",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T03:46:24.545981",
+    "updated_at": "2026-02-02T03:46:24.545981",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_034920": {
+    "id": "thread_20260202_034920",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T03:49:20.333778",
+    "updated_at": "2026-02-02T03:53:48.560730",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Is mahine kitni kamai hui?\n",
+        "timestamp": "2026-02-02T03:53:12.095360",
+        "metadata": {
+          "context": {
+            "revenue": 1771.6100000000001,
+            "profit": -3177.8699999999994,
+            "margin": -179.37751536737764,
+            "inventory_items": 1088,
+            "old_stock_value": 10368.39,
+            "low_stock_count": 10
+          }
+        }
+      },
+      {
+        "role": "assistant",
+        "content": "**Current Situation:**\n- Revenue: Rs. 1,772\n- Profit: Rs. -3,178\n- Profit Margin: -179.4%\n- Inventory Items: 1,088\n- Old Stock Value: Rs. 10,368\n- Low Stock Items: 10\n\nIs mahine ki kamai calculate karne ke liye:\nKamai = Revenue - Profit\n\nKamai = Rs. 1,772 - Rs. (-3,178)\nKamai = Rs. 1,772 + Rs. 3,178\nKamai = Rs. 4,950\n\nIs mahine ki kamai Rs. 4,950 hai. Agar koi aur sawal ho toh pooch sakte hain.",
+        "timestamp": "2026-02-02T03:53:12.097380",
+        "metadata": {
+          "tokens": 861
+        }
+      },
+      {
+        "role": "user",
+        "content": "mujhay abb knsay item order krnay chaiye\n\n",
+        "timestamp": "2026-02-02T03:53:48.555766",
+        "metadata": {
+          "context": {
+            "revenue": 1771.6100000000001,
+            "profit": -3177.8699999999994,
+            "margin": -179.37751536737764,
+            "inventory_items": 1088,
+            "old_stock_value": 10368.39,
+            "low_stock_count": 10
+          }
+        }
+      },
+      {
+        "role": "assistant",
+        "content": "**Current Situation:**\n- Revenue: Rs. 1,772\n- Profit: Rs. -3,178\n- Profit Margin: -179.4%\n- Inventory Items: 1,088\n- Old Stock Value: Rs. 10,368\n- Low Stock Items: 10\n\nAgar aapko ab kis item ko order karna chahiye, toh yeh steps follow kar sakte hain:\n\n1. Analyze Sales Data:\n   - Identify high-demand items jo zyada bik rahe hain.\n   - Check which items are contributing positively towards revenue.\n\n2. Monitor Stock Levels:\n   - Review low stock items to prioritize restocking.\n   - Avoid overstocking items with slow sales.\n\n3. Consider Profit Margins:\n   - Focus on items with higher profit margins for better financial performance.\n\n4. Customer Demand:\n   - Understand customer preferences aur unke feedback ke hisaab se items ko restock karein.\n\nBy following these steps, aap sahi items ko order karke inventory management ko optimize kar sakte hain aur sales ko boost kar sakte hain. Agar specific item-level data available hai, toh uss data ka istemal karke informed decisions lena beneficial hoga.",
+        "timestamp": "2026-02-02T03:53:48.560730",
+        "metadata": {
+          "tokens": 1228
+        }
+      }
+    ],
+    "metadata": {}
+  },
+  "thread_20260202_035049": {
+    "id": "thread_20260202_035049",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T03:50:49.601678",
+    "updated_at": "2026-02-02T03:51:19.225605",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Konsi items zyada bik rahi hain?\n",
+        "timestamp": "2026-02-02T03:51:19.223601",
+        "metadata": {
+          "context": {
+            "revenue": 1771.6100000000001,
+            "profit": -3177.8699999999994,
+            "margin": -179.37751536737764,
+            "inventory_items": 1088,
+            "old_stock_value": 10368.39,
+            "low_stock_count": 10
+          }
+        }
+      },
+      {
+        "role": "assistant",
+        "content": "**Current Situation:**\n- Revenue: Rs. 1,772\n- Profit: Rs. -3,178\n- Profit Margin: -179.4%\n- Inventory Items: 1,088\n- Old Stock Value: Rs. 10,368\n- Low Stock Items: 10\n\n**Problems:**\n1. Negative profit margin indicates losses.\n2. High number of inventory items and old stock value could lead to storage costs and obsolescence.\n3. Low stock items can lead to missed sales opportunities.\n\n**Practical Solutions:**\n1. Analyze sales data to identify top-selling items.\n2. Implement a clearance sale strategy for old stock.\n3. Prioritize restocking low stock items with high demand.\n\n**Next Steps:**\n1. Generate a sales report to identify top-selling items.\n2. Calculate the cost of holding old stock and plan a clearance sale.\n3. Regularly review and update inventory levels to meet customer demand effectively.\n\nAgar specific item-level data available hai, toh aap uss data ko analyze karke sales trends aur customer preferences ka insight gain kar sakte hain. Yeh aapko zyada bikne wali items ko identify karne mein madad karega.",
+        "timestamp": "2026-02-02T03:51:19.225605",
+        "metadata": {
+          "tokens": 597
+        }
+      }
+    ],
+    "metadata": {}
+  },
+  "thread_20260202_040238": {
+    "id": "thread_20260202_040238",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T04:02:38.076584",
+    "updated_at": "2026-02-02T04:02:38.076584",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_040253": {
+    "id": "thread_20260202_040253",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T04:02:53.259281",
+    "updated_at": "2026-02-02T04:02:53.259281",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_040647": {
+    "id": "thread_20260202_040647",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T04:06:47.728226",
+    "updated_at": "2026-02-02T04:06:47.728226",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_040729": {
+    "id": "thread_20260202_040729",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T04:07:29.175594",
+    "updated_at": "2026-02-02T04:07:29.175594",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_092339": {
+    "id": "thread_20260202_092339",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T09:23:39.931776",
+    "updated_at": "2026-02-02T09:23:39.931776",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_104143": {
+    "id": "thread_20260202_104143",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T10:41:43.689775",
+    "updated_at": "2026-02-02T10:41:43.689775",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_104230": {
+    "id": "thread_20260202_104230",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T10:42:30.669954",
+    "updated_at": "2026-02-02T10:43:50.351440",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Is mahine kitni kamai hui?",
+        "timestamp": "2026-02-02T10:43:26.519596",
+        "metadata": {
+          "context": {
+            "revenue": 1771.6100000000001,
+            "profit": -3177.8699999999994,
+            "margin": -179.37751536737764,
+            "inventory_items": 1088,
+            "old_stock_value": 10368.39,
+            "low_stock_count": 10
+          }
+        }
+      },
+      {
+        "role": "assistant",
+        "content": "Tumhara business is mahine loss mein hai with a profit of -Rs. 3,178, jo ek concerning sign hai. Profit margin bhi negative hai, specifically -179.4%, indicating ke expenses revenue se zyada hain.\n\nIs situation mein, pehle inventory management ko focus karna important hai. Tumhare paas 1,088 items hain with 10 low stock items, indicating potential stock management issues.\n\nTo improve profitability, inventory turnover ko optimize karna hoga. Old stock value bhi high hai, so outdated stock ko clearance sale ke through dispose karna beneficial ho sakta hai.\n\nRevenue generation ke liye, marketing strategies ko revamp karke customer base expand karna aur sales increase karna crucial hoga.\n\nIs situation mein, immediate steps include:\n1. Inventory analysis to identify slow-moving items\n2. Implementing targeted marketing campaigns\n3. Cost-cutting measures to improve profit margins\n\nAgar detailed strategy chahiye ho, feel free to ask!",
+        "timestamp": "2026-02-02T10:43:26.521596",
+        "metadata": {
+          "tokens": 933
+        }
+      },
+      {
+        "role": "user",
+        "content": "Is mahine kitni kamai hui?",
+        "timestamp": "2026-02-02T10:43:50.345483",
+        "metadata": {
+          "context": {
+            "revenue": 1771.6100000000001,
+            "profit": -3177.8699999999994,
+            "margin": -179.37751536737764,
+            "inventory_items": 1088,
+            "old_stock_value": 10368.39,
+            "low_stock_count": 10
+          }
+        }
+      },
+      {
+        "role": "assistant",
+        "content": "Acha, main aik aur angle se dekhta hun...\n\nIs mahine ki performance dekhte hain, profit situation ab bhi negative hai with a loss of -Rs. 3,178. Profit margin bhi negative hai, specifically -179.4%, indicating ke expenses revenue se zyada hain.\n\nIs loss ke peeche kuch reasons ho sakte hain jaise high inventory holding cost ya low sales volume. Inventory items 1,088 hain with 10 low stock items, jo inventory management ki zarurat indicate karte hain.\n\nIs situation mein, inventory optimization aur cost control key areas hain jahan focus karna hoga. Old stock value bhi high hai, so old stock clearance se space aur cash flow optimize kar sakte ho.\n\nRevenue increase ke liye, focus on sales strategies, marketing efforts, aur customer retention strategies important honge.\n\nIs critical situation mein, immediate steps include:\n1. Detailed inventory analysis to identify slow-moving items\n2. Implementing targeted marketing campaigns to boost sales\n3. Cost reduction measures to improve profit margins\n\nAgar aur help chahiye ho, feel free to ask for specific strategies!",
+        "timestamp": "2026-02-02T10:43:50.351440",
+        "metadata": {
+          "tokens": 1279
+        }
+      }
+    ],
+    "metadata": {}
+  },
+  "thread_20260202_120419": {
+    "id": "thread_20260202_120419",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T12:04:19.134020",
+    "updated_at": "2026-02-02T12:05:06.653465",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Is mahine kitni kamai hui?",
+        "timestamp": "2026-02-02T12:04:45.859020",
+        "metadata": {
+          "context": {
+            "revenue": 1771.6100000000001,
+            "profit": -3177.8699999999994,
+            "margin": -179.37751536737764,
+            "inventory_items": 1088,
+            "old_stock_value": 10368.39,
+            "low_stock_count": 10
+          }
+        }
+      },
+      {
+        "role": "assistant",
+        "content": "💰 Rs. 1,772 ki kamai hui. Revenue negative profit ki wajah se concern hai! ⚠️",
+        "timestamp": "2026-02-02T12:04:45.864056",
+        "metadata": {
+          "tokens": 514
+        }
+      },
+      {
+        "role": "user",
+        "content": "Growth ke liye tips?",
+        "timestamp": "2026-02-02T12:05:06.650073",
+        "metadata": {
+          "context": {
+            "revenue": 1771.6100000000001,
+            "profit": -3177.8699999999994,
+            "margin": -179.37751536737764,
+            "inventory_items": 1088,
+            "old_stock_value": 10368.39,
+            "low_stock_count": 10
+          }
+        }
+      },
+      {
+        "role": "assistant",
+        "content": "🎯 Priority: Costs ko kam karo, pricing strategy revise karo.  \n💡 Quick tip: Old stock par 20% discount offer karo, inventory jaldi clear hoga! 📈",
+        "timestamp": "2026-02-02T12:05:06.653465",
+        "metadata": {
+          "tokens": 612
+        }
+      }
+    ],
+    "metadata": {}
+  },
+  "thread_20260202_121339": {
+    "id": "thread_20260202_121339",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T12:13:39.303905",
+    "updated_at": "2026-02-02T12:13:39.303905",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_121425": {
+    "id": "thread_20260202_121425",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T12:14:25.430793",
+    "updated_at": "2026-02-02T12:14:25.430793",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_160440": {
+    "id": "thread_20260202_160440",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T16:04:40.330688",
+    "updated_at": "2026-02-02T16:04:40.330688",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_160441": {
+    "id": "thread_20260202_160441",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T16:04:41.024689",
+    "updated_at": "2026-02-02T16:04:41.024689",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_160529": {
+    "id": "thread_20260202_160529",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T16:05:29.696698",
+    "updated_at": "2026-02-02T16:05:29.696698",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_212002": {
+    "id": "thread_20260202_212002",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T21:20:02.751013",
+    "updated_at": "2026-02-02T21:20:02.751013",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260202_212003": {
+    "id": "thread_20260202_212003",
+    "title": "New Conversation",
+    "created_at": "2026-02-02T21:20:03.922010",
+    "updated_at": "2026-02-02T21:20:03.922010",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_085643": {
+    "id": "thread_20260203_085643",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T08:56:43.316833",
+    "updated_at": "2026-02-03T08:56:43.316833",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_095225": {
+    "id": "thread_20260203_095225",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T09:52:25.788883",
+    "updated_at": "2026-02-03T09:52:25.788883",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_095226": {
+    "id": "thread_20260203_095226",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T09:52:26.490887",
+    "updated_at": "2026-02-03T09:52:26.490887",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_234912": {
+    "id": "thread_20260203_234912",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T23:49:12.809523",
+    "updated_at": "2026-02-03T23:49:12.809523",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_234914": {
+    "id": "thread_20260203_234914",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T23:49:14.535970",
+    "updated_at": "2026-02-03T23:49:14.535970",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_235230": {
+    "id": "thread_20260203_235230",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T23:52:30.875765",
+    "updated_at": "2026-02-03T23:52:30.875765",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_235232": {
+    "id": "thread_20260203_235232",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T23:52:32.418938",
+    "updated_at": "2026-02-03T23:52:32.418938",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260203_235359": {
+    "id": "thread_20260203_235359",
+    "title": "New Conversation",
+    "created_at": "2026-02-03T23:53:59.390119",
+    "updated_at": "2026-02-03T23:53:59.390119",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260204_044620": {
+    "id": "thread_20260204_044620",
+    "title": "Chat 04 Feb, 04:46",
+    "created_at": "2026-02-04T04:46:20.907750",
+    "updated_at": "2026-02-04T04:46:20.907750",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260204_045932": {
+    "id": "thread_20260204_045932",
+    "title": "Chat 04 Feb, 04:59",
+    "created_at": "2026-02-04T04:59:32.908819",
+    "updated_at": "2026-02-04T04:59:32.908819",
+    "messages": [],
+    "metadata": {}
+  },
+  "thread_20260208_080514": {
+    "id": "thread_20260208_080514",
+    "title": "New Conversation",
+    "created_at": "2026-02-08T08:05:14.300622",
+    "updated_at": "2026-02-08T08:05:14.300622",
+    "messages": [],
+    "metadata": {}
+  }
+}

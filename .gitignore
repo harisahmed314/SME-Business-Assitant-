@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+# For people using Anaconda
+.conda/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Virtualenv local settings
+.python-version
+
+# Pytest / Unit test reports
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+
+# Sensitive Information (Never commit these!)
+.env
+.secrets
+*.key
+*.pem
+
+# IDE Specific (Optional but recommended)
+.vscode/
+.idea/
+*.swp
